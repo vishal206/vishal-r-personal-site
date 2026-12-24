@@ -1,7 +1,11 @@
+import ArticleSection from "./components/articleSection";
+import Header from "./components/header";
+
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      yo!
+    <div className="bg-black font-sans subpixel-antialiased mt-8 mx-36">
+      <Header />
+      <ArticleSection />
     </div>
   );
 }
