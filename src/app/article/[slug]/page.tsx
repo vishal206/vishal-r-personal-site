@@ -4,7 +4,7 @@ import Header from "@/app/components/header";
 export default async function Page({ params }: PageProps<"/article/[slug]">) {
   const { slug } = await params;
   return (
-    <div className="h-screen">
+    <div className="bg-white">
       <div className="flex flex-row gap-4 justify-center max-w-6xl mx-auto">
         <div className="flex-4 ">
           <Header />
