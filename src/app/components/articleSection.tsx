@@ -1,7 +1,7 @@
 export default function ArticleSection() {
   return (
-    <>
-      <div className="uppercase font-light text-xs text-green-400 mt-12 font-mono tracking-[.25rem]">
+    <div className="max-w-6xl mx-auto">
+      <div className="uppercase font-light text-xs text-green-400 font-mono tracking-[.25rem]">
         Articles I wrote
       </div>
 
@@ -22,6 +22,6 @@ export default function ArticleSection() {
           <div className="aspect-video bg-blue-600 rounded-t-2xl" />
         </div>
       </div>
-    </>
+    </div>
   );
 }
