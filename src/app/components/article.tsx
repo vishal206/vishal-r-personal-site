@@ -20,7 +20,7 @@ export default async function Article({ slug }: { slug: string }) {
         />
       </div>
       <div className="text-sm text-gray-500 mb-8">{metadata.date}</div>
-      <div className="prose max-w-none **:text-gray-800">
+      <div className="prose max-w-none **:text-gray-800 prose-code:text-gray-50">
         <Content />
       </div>
     </div>
