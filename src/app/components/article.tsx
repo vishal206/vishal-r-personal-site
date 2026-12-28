@@ -16,7 +16,7 @@ export default async function Article({ slug }: { slug: string }) {
           alt={metadata.title}
           fill
           sizes="100vw"
-          className="rounded-xl"
+          className="rounded-xl object-cover"
         />
       </div>
       <div className="text-sm text-gray-500 mb-8">{metadata.date}</div>
