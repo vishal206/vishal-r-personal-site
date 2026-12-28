@@ -5,7 +5,9 @@ export default async function Page({ params }: PageProps<"/article/[slug]">) {
   const { slug } = await params;
   return (
     <div className="bg-white">
-      <Header />
+      <div className="bg-[#4a188e]">
+        <Header />
+      </div>
       <div className="flex flex-row justify-center">
         <div className="flex-1 bg-green-200 h-screen sticky top-0">
           <div className="w-5 h-5 bg-blue-500"></div>
