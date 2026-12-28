@@ -8,7 +8,7 @@ export default function ArticleItem({ post }: { post: Post }) {
       className="flex flex-col gap-2 h-full "
       href={`/article/${post.slug}`}
     >
-      <div className="h-full flex flex-col overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 hover:border-gray-400 transition-all">
+      <div className="h-full flex flex-col overflow-hidden ">
         <div className="relative w-full aspect-video">
           <Image
             src={post.banner || "/default-banner.jpg"}
@@ -17,11 +17,11 @@ export default function ArticleItem({ post }: { post: Post }) {
             className="object-cover"
           />
         </div>
-        <div className="p-3 flex-1 flex flex-col justify-evenly gap-1">
-          <div className="text-lg font-display font-black text-gray-800">
+        <div className="py-1 flex-1 flex flex-col justify-center gap-1">
+          <div className="text-lg font-display font-black text-foreground">
             {post.title}
           </div>
-          <div className="text-xs font-extralight text-gray-500 uppercase tracking-[.1rem]">
+          <div className="text-xs font-extralight text-foreground/70 uppercase tracking-[.1rem]">
             {post.date}
           </div>
         </div>

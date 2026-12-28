@@ -5,7 +5,7 @@ export default async function Article({ slug }: { slug: string }) {
     `@/app/Posts/BlogPosts/${slug}.mdx`
   );
   return (
-    <div className="max-w-6xl mx-auto text-gray-800">
+    <div className="max-w-6xl mx-auto text-foreground">
       <div className="text-xs text-sky-700 font-mono uppercase tracking-[.25rem] mb-2">
         {metadata.tags}
       </div>
@@ -20,7 +20,7 @@ export default async function Article({ slug }: { slug: string }) {
         />
       </div>
       <div className="text-sm text-gray-500 mb-8">{metadata.date}</div>
-      <div className="prose max-w-none **:text-gray-800 prose-code:text-gray-50">
+      <div className="prose max-w-none **:text-foreground prose-code:text-green-400 prose-lg prose-slate">
         <Content />
       </div>
     </div>
