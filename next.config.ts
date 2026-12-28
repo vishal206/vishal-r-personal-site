@@ -16,6 +16,25 @@ const nextConfig: NextConfig = {
     agentUpgrade: false,
   },
   pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "www.themoviedb.org",
+        pathname: "/t/p/**",
+      },
+      {
+        protocol: "https",
+        hostname: "github.com",
+        pathname: "/vishal206/personal-site-images/**",
+      },
+      {
+        protocol: "https",
+        hostname: "www.thisiscolossal.com",
+        pathname: "/wp-content/uploads/**",
+      },
+    ],
+  },
 };
 
 const withMDX = createMDX({
