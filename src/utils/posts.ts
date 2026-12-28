@@ -6,6 +6,7 @@ export type PostMetadata = {
   date: string;
   tags: string[];
   banner?: string;
+  description?: string;
 };
 
 export type Post = PostMetadata & {

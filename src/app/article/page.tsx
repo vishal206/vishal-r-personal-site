@@ -11,12 +11,7 @@ export default async function Article() {
       <ul className="grid grid-cols-4 gap-4 max-w-6xl mx-auto">
         {posts.map((post) => (
           <li key={post.slug} className=" ">
-            <Link
-              href={`/article/${post.slug}`}
-              className="hover:underline text-black"
-            >
-              <ArticleItem post={post} />
-            </Link>
+            <ArticleItem post={post} />
           </li>
         ))}
       </ul>
