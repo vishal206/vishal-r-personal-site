@@ -9,6 +9,9 @@ export default function ArticleItem({ post }: { post: Post }) {
       href={`/article/${post.slug}`}
     >
       <div className="h-full flex flex-col overflow-hidden ">
+        <div className="w-fit uppercase font-light text-[8px] bg-gray-600 py-1 px-2 text-slate-1 font-mono tracking-[.25rem]">
+          {post.tags}
+        </div>
         <div className="relative w-full aspect-video">
           <Image
             src={post.banner || "/default-banner.jpg"}
