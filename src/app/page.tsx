@@ -3,7 +3,7 @@ import Header from "./components/header";
 
 export default function Home() {
   return (
-    <div className="font-sans subpixel-antialiased">
+    <div className="font-sans subpixel-antialiased cursor-default">
       <Header />
       <ArticleSection />
     </div>
