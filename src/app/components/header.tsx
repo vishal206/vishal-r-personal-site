@@ -16,7 +16,7 @@ export default function Header() {
           href="https://www.linkedin.com/in/vishal-r-profile"
           target="_blank"
         />
-        <Button label="RSS" href="https://github.com/vishal206" />
+        {/* <Button label="RSS" href="https://github.com/vishal206" /> */}
 
         <Button
           label="Resume"
