@@ -7,10 +7,10 @@ export default async function Article() {
   return (
     <div className="bg-[#e6d2e7]">
       <Header />
-      <div className="text-9xl font-bold text-[#1b152b] text-center h-[45vh] tracking-wide">
+      <div className="text-9xl font-bold text-foreground text-center mb-20 tracking-wide">
         Articles
       </div>
-      <ul className="grid grid-cols-4 gap-4 mx-4">
+      <ul className="grid grid-cols-3 gap-8 max-w-6xl mx-auto">
         {posts.map((post) => (
           <li key={post.slug} className=" ">
             <ArticleItem post={post} />

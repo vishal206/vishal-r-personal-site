@@ -6,14 +6,14 @@ import Button from "./button";
 export default async function ArticleSection() {
   const posts = (await getAllPosts()).slice(0, 5);
   return (
-    <div className="max-w-6xl mx-auto">
+    <div className="">
       <div className="flex justify-between items-center">
         <div className="font-normal text-sm bg-black py-1 px-2 text-white font-doto">
           Articles I wrote
         </div>
       </div>
 
-      <div className="flex">
+      <div className="flex max-w-6xl mx-auto">
         <div className="flex-4 mr-10">
           <ArticleMainItem post={posts[0]} />
         </div>
