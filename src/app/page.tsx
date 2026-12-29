@@ -3,7 +3,7 @@ import Header from "./components/header";
 
 export default function Home() {
   return (
-    <div className="font-sans subpixel-antialiased cursor-default">
+    <div className="font-sans subpixel-antialiased cursor-default bg-background">
       <div className="flex flex-col justify-between bg-[#e6d2e7] h-screen bg-[url(/assets/background.jpg)] bg-cover bg-center gap-4">
         <div>
           <Header />
