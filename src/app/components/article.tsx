@@ -5,8 +5,8 @@ export default async function Article({ slug }: { slug: string }) {
     `@/app/Posts/BlogPosts/${slug}.mdx`
   );
   return (
-    <div className="mx-4 text-gray-800">
-      <div className="w-fit uppercase font-light text-[12px] bg-black py-1 px-2 text-slate-400 font-mono tracking-[.25rem] mb-6 -mx-4">
+    <div className="mx-8 text-gray-800">
+      <div className="w-fit uppercase font-light text-[12px] bg-black py-1 px-2 text-slate-400 font-mono tracking-[.25rem] mb-6 -mx-8">
         {metadata.tags}
       </div>
       <div className="flex gap-2 mb-6">

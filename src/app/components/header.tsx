@@ -1,42 +1,17 @@
-import Link from "next/link";
+import Button from "./button";
 
 export default function Header() {
   return (
     <div className="flex justify-between items-start h-18 gap-4 text-foreground px-4">
-      <Link
-        href="/"
-        className="uppercase font-light text-[12px] bg-foreground py-1 px-2 text-gray-700 font-mono tracking-[.25rem] hover:bg-gray-700 hover:text-foreground transition-colors"
-      >
-        Vishal R
-      </Link>
-      <div className="flex flex-row h-6 gap-4">
-        <Link
-          href="/article"
-          className="uppercase font-light text-[12px] bg-foreground py-1 px-2 text-gray-700 font-mono tracking-[.25rem] hover:bg-gray-700 hover:text-foreground transition-colors"
-        >
-          Articles
-        </Link>
-        <Link
-          href="https://github.com/vishal206"
-          target="_blank"
-          className="uppercase font-light text-[12px] bg-foreground py-1 px-2 text-gray-700 font-mono tracking-[.25rem] hover:bg-gray-700 hover:text-foreground transition-colors"
-        >
-          Github
-        </Link>
-        <Link
+      <Button label="Vishal-R-Dot-Dev" href="/" />
+      <div className="flex flex-row gap-4">
+        <Button label="Articles" href="/article" />
+        <Button label="Github" href="https://github.com/vishal206" />
+        <Button
+          label="LinkedIn"
           href="https://www.linkedin.com/in/vishal-r-profile"
-          target="_blank"
-          className="uppercase font-light text-[12px] bg-foreground py-1 px-2 text-gray-700 font-mono tracking-[.25rem] hover:bg-gray-700 hover:text-foreground transition-colors"
-        >
-          LinkedIn
-        </Link>
-        <Link
-          href="/"
-          target="_blank"
-          className="uppercase font-light text-[12px] bg-foreground py-1 px-2 text-gray-700 font-mono tracking-[.25rem] hover:bg-gray-700 hover:text-foreground transition-colors"
-        >
-          RSS
-        </Link>
+        />
+        <Button label="RSS" href="https://github.com/vishal206" />
       </div>
     </div>
   );

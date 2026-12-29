@@ -5,9 +5,9 @@ import ArticleItem from "../components/articleItem";
 export default async function Article() {
   const posts = await getAllPosts();
   return (
-    <div className="bg-[#4a188e]">
+    <div className="bg-[#e6d2e7]">
       <Header />
-      <div className="text-9xl font-bold text-[#6ff7ec] text-center h-[45vh] tracking-wide">
+      <div className="text-9xl font-bold text-[#1b152b] text-center h-[45vh] tracking-wide">
         Articles
       </div>
       <ul className="grid grid-cols-4 gap-4 mx-4">
