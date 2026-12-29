@@ -5,23 +5,33 @@ export default async function Article({ slug }: { slug: string }) {
     `@/app/Posts/BlogPosts/${slug}.mdx`
   );
   return (
-    <div className="max-w-6xl mx-auto text-gray-800">
-      <div className="text-xs text-sky-700 font-mono uppercase tracking-[.25rem] mb-2">
-        {metadata.tags}
-      </div>
-      <div className="text-4xl font-bold">{metadata.title}</div>
-      <div className="relative w-full aspect-video">
-        <Image
-          src={metadata.banner}
-          alt={metadata.title}
-          fill
-          sizes="100vw"
-          className="rounded-xl object-cover"
-        />
-      </div>
-      <div className="text-sm text-gray-500 mb-8">{metadata.date}</div>
-      <div className="prose max-w-none **:text-gray-800 prose-code:text-gray-50">
-        <Content />
+    <div className="cursor-default">
+      <div>
+        <div className="flex gap-6 mb-6 max-w-5xl mx-auto">
+          <div className="flex-1 min-w-0 flex flex-col items-center justify-around text-center">
+            <div className="w-fit font-bold text-sm bg-black py-1 px-4 text-white font-doto">
+              {metadata.tags}
+            </div>
+            <div className="max-w-full wrap-break-word text-6xl font-bold text-foreground font-display">
+              {metadata.title}
+            </div>
+            <div className="text-[12px] font-normal font-mono text-foreground/60 border border-foreground/60 px-2 py-0.5">
+              {metadata.date}
+            </div>
+          </div>
+          <div className="relative flex-1 min-w-0 self-center aspect-video">
+            <Image
+              src={metadata.banner}
+              alt={metadata.title}
+              fill
+              className="object-cover"
+            />
+          </div>
+        </div>
+
+        <div className="max-w-5xl mx-auto prose **:text-gray-800 prose-code:text-green-400 prose-lg prose-slate prose-p:text-justify">
+          <Content />
+        </div>
       </div>
     </div>
   );
