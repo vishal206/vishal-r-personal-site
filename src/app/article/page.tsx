@@ -5,7 +5,7 @@ import ArticleItem from "../components/articleItem";
 export default async function Article() {
   const posts = await getAllPosts();
   return (
-    <div className="bg-[#e6d2e7]">
+    <div className="bg-[#e6d2e7] cursor-default">
       <Header />
       <div className="text-9xl font-bold text-foreground text-center mb-20 tracking-wide">
         Articles
