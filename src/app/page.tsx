@@ -10,7 +10,7 @@ export default function Home() {
           <div className="max-w-6xl mx-auto text-7xl font-semibold text-foreground h-[45vh] tracking-wide text-left">
             <div className="mb-12">{"Yo! I'm Vishal Ravi,"}</div> A Software
             engineer at Condé Nast Technology Lab, working with React, Python
-            and LLM agents.
+            and AI Agents.
           </div>
         </div>
         <div className="self-end font-normal text-sm bg-black py-1 px-2 text-white font-doto">

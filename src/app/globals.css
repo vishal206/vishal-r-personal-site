@@ -14,6 +14,7 @@
 
 @theme inline {
   --color-background: #03aa5cbd;
+  --color-background2: #d53681b3;
   --color-foreground: #1e1e1edb;
   --color-primary: #662dec;
   --font-sans: var(--font-geist-sans);

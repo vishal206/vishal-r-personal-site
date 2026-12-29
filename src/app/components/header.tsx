@@ -6,12 +6,23 @@ export default function Header() {
       <Button label="Vishal-R-Dot-Dev" href="/" />
       <div className="flex flex-row gap-4">
         <Button label="Articles" href="/article" />
-        <Button label="Github" href="https://github.com/vishal206" />
+        <Button
+          label="Github"
+          href="https://github.com/vishal206"
+          target="_blank"
+        />
         <Button
           label="LinkedIn"
           href="https://www.linkedin.com/in/vishal-r-profile"
+          target="_blank"
         />
         <Button label="RSS" href="https://github.com/vishal206" />
+
+        <Button
+          label="Resume"
+          href="/assets/Vishal_Resume-Ci0fteeH.pdf"
+          target="_blank"
+        />
       </div>
     </div>
   );

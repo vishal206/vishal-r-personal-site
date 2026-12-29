@@ -24,7 +24,7 @@ export default function ArticleMainItem({ post }: { post: Post }) {
           <div className="text-lg font-doto font-black text-foreground group-hover:text-primary">
             {post.title}
           </div>
-          <div className="text-xs/5.5 tracking-wide text-foreground font-stack-sans font-extralight line-clamp-3 group-hover:text-primary">
+          <div className="text-xs/5.5 text-justify tracking-wide text-foreground font-stack-sans font-extralight line-clamp-3 group-hover:text-primary">
             {post.description}
           </div>
         </div>
