@@ -14,7 +14,7 @@ export default function Home() {
           </div>
         </div>
         <div className="self-end font-normal text-sm bg-black py-1 px-2 text-white font-doto">
-          This app was not vibe coded
+          This site was not vibe coded
         </div>
       </div>
       <ArticleSection />
